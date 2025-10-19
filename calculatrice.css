@@ -1,0 +1,103 @@
+body {
+  background: linear-gradient(135deg, #9aa29f, #d45cac);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+.calculator {
+  background-color: #27d2f4;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 10px 25px rgba(53, 45, 137, 0.4);
+  width: 320px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#btnScientific {
+  background-color: #10b981;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+  width: 100%;
+  cursor: pointer;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+#btnScientific:hover {
+  background-color: #059669;
+}
+
+#screen {
+  width: 100%;
+  height: 60px;
+  font-size: 24px;
+  border-radius: 10px;
+  border: none;
+  text-align: right;
+  margin-bottom: 15px;
+  padding-right: 10px;
+}
+
+.buttons, .scientific {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  background-color: #eb68c3;
+  color: rgb(4, 115, 117);
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  padding: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #0a67ea;
+}
+
+.operator {
+  background-color: #25ebca;
+}
+
+.operator:hover {
+  background-color: #0f97d6;
+}
+
+#equal {
+  background-color: #8b7df3;
+}
+
+#equal:hover {
+  background-color: #15a4c4;
+}
+
+#clear {
+  background-color: #f50a0a;
+}
+
+#del {
+  background-color: #f44b4bfc;
+}
+
+.scientific {
+  display: none;
+  margin-top: 10px;
+}
+
+.show {
+  display: grid;
+}

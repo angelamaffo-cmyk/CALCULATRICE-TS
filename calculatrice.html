@@ -1,0 +1,53 @@
+
+      <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculatrice Scientifique</title>
+    <link rel="stylesheet" href="calculatrice.css">
+</head>
+<body>
+ <div class="calculator">
+    <h2>Angela TEMGOUA- Scientific Calculator</h2>
+
+    <button id="btnScientific">Scientific</button>
+
+    <input type="text" id="screen" readonly>
+
+    <div class="buttons">
+      <button>7</button>
+      <button>8</button>
+      <button>9</button>
+      <button class="operator">+</button>
+
+      <button>4</button>
+      <button>5</button>
+      <button>6</button>
+      <button class="operator">-</button>
+
+      <button>1</button>
+      <button>2</button>
+      <button>3</button>
+      <button class="operator">*</button>
+
+      <button>0</button>
+      <button id="clear">AC</button>
+      <button id="del">DEL</button>
+      <button id="equal">=</button>
+    </div>
+
+    <!-- Partie scientifique cachée -->
+    <div class="scientific" id="scientificPart">
+      <button>sin</button>
+      <button>cos</button>
+      <button>tan</button>
+      <button>log</button>
+      <button>exp</button>
+      <button>√</button>
+    </div>
+  </div>
+
+<script src="calculatrice.js" type="module"></script>
+</body>
+</html>
